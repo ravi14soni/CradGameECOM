@@ -1,0 +1,127 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/_Project/Core/Scenes/Loading.unity
+    guid: 9fc0d4010bbf28b4594072e72b8655ab
+  - enabled: 0
+    path: Assets/_Project/Core/Scenes/LoginRegister.unity
+    guid: ea247bae4109758418059c83f831a1dd
+  - enabled: 0
+    path: Assets/_Project/Core/Scenes/HomePage.unity
+    guid: 9f449a7eb15177047b0a2937245e136c
+  - enabled: 0
+    path: Assets/_Project/Games/DragonTiger/Scenes/DragonTiger.unity
+    guid: a0068bd76d0e57546a499409a7873491
+  - enabled: 0
+    path: Assets/_Project/Games/AndarBahar/Scenes/AndarBahar.unity
+    guid: 93378ec0b9f0ca149839acd8c1def79d
+  - enabled: 0
+    path: Assets/_Project/Games/HeadTail/Scenes/HeadTail.unity
+    guid: cd2ca8453e0b6254fb77bf2da3855d1f
+  - enabled: 0
+    path: Assets/_Project/Games/PointRummy/Scenes/PointTable.unity
+    guid: 2d3759667b138924d8826c6c21598a87
+  - enabled: 0
+    path: Assets/_Project/Games/PointRummy/Rummy(Arjun)/Assets/Scenes/Rummy_13.unity
+    guid: ccd15ebe09c4fb242ba826b261e207d4
+  - enabled: 0
+    path: Assets/_Project/Games/ColorPrediction/Scenes/ColorPrediction.unity
+    guid: 0c42d34185e2a4845be32c98f6e4f75c
+  - enabled: 0
+    path: Assets/_Project/Games/CarRoullete/Scenes/CarRoullete.unity
+    guid: b8797b83d9d1686fcb3d585e5fb6e630
+  - enabled: 0
+    path: Assets/_Project/Games/AnimalRoullete/Scenes/AnimalRoullete.unity
+    guid: 174c130843596d52c81ac87d445a7c57
+  - enabled: 0
+    path: Assets/_Project/Games/JackPotTeenPatti/Scenes/JackpotTeenPatti.unity
+    guid: c8120e28f0b795849967bd1f6081fda2
+  - enabled: 0
+    path: Assets/_Project/Games/Barracat/Scenes/Baccarat.unity
+    guid: 96b9175ce0705a34e9dac096af8bfe18
+  - enabled: 0
+    path: Assets/_Project/Games/7UPDown/Scenes/New7UPDown.unity
+    guid: 3c4b1fa5e1fba60a89fd54c98ba60ccc
+  - enabled: 0
+    path: Assets/_Project/Games/RouletteGame/Roulette/Scenes/EuropeanRoulette_mobile.unity
+    guid: b24f0918bb57e5d41bafabfcce6ee895
+  - enabled: 0
+    path: Assets/_Project/Games/RedBlack/Scenes/RedBlack.unity
+    guid: 9a499290c2d19284994264b001383ce4
+  - enabled: 0
+    path: Assets/_Project/Games/JhundiMunda/Scenes/JhundiMunda.unity
+    guid: c7cdb80ffd377e64fb074818d4453b62
+  - enabled: 0
+    path: Assets/1_ModernSuitsSlotAsset/Scenes_Modern/2_Slot_3X5.unity
+    guid: 1b6f9adcaed688a46b4fe931f655bb69
+  - enabled: 0
+    path: Assets/_Project/Games/Aviator/Scenes/aviator.unity
+    guid: 6aa7071a5e074914384a348a82e9fb40
+  - enabled: 0
+    path: Assets/_Project/Games/AndarBaharPlus/Scenes/AndarBaharPlus.unity
+    guid: bd07be9b77e6bb545b851f1d9a3748d2
+  - enabled: 0
+    path: Assets/_Project/Games/PointRummy/Rummy(Arjun)/Assets/Scenes/Pool_Rummy/Join_Table(Pool).unity
+    guid: afeadd098c1262247ba986833761258e
+  - enabled: 0
+    path: Assets/_Project/Games/PointRummy/Rummy(Arjun)/Assets/Scenes/Pool_Rummy/Pool_Rummy.unity
+    guid: edf133ece062ac5428fd2d616c12ca7d
+  - enabled: 0
+    path: Assets/_Project/Games/TeenPatti/Teen_Patti/Scenes/TeenPatti_JoinTable.unity
+    guid: cc071cf981b10194c9d97514aad403f2
+  - enabled: 0
+    path: Assets/_Project/Games/TeenPatti/Teen_Patti/Scenes/TeenPatti_GamePlay.unity
+    guid: 12ee2ce1eaedfe742b20dbe541c5469c
+  - enabled: 0
+    path: Assets/_Project/Games/PointRummy/Rummy(Arjun)/Assets/Scenes/Deal_Rummy/Join_Table(Deal).unity
+    guid: c27eccf0b9facd5488eef08f65d7c6e3
+  - enabled: 0
+    path: Assets/_Project/Games/PointRummy/Rummy(Arjun)/Assets/Scenes/Deal_Rummy/DealRummy.unity
+    guid: 88615bc1bce9a1d45bfde5a5bc635c94
+  - enabled: 0
+    path: Assets/_Project/Games/Roulette 2D/Scenes/Roulette_2D.unity
+    guid: 0d5330c77336ef745ade160de1e3e332
+  - enabled: 0
+    path: Assets/1_ModernSuitsSlotAsset/Scenes_Modern/2_Jungle__3X4.unity
+    guid: 76a896befeb557d40baa7e619587867c
+  - enabled: 0
+    path: Assets/1_ModernSuitsSlotAsset/Scenes_Modern/3_MagicSlot__3X4 1.unity
+    guid: deea2fbc91711944db879dd71afbdaf4
+  - enabled: 0
+    path: Assets/1_ModernSuitsSlotAsset/Scenes_Modern/4_ChinesSlot_3X5 1.unity
+    guid: ef7170d53af8fcb409098523bbd19e80
+  - enabled: 0
+    path: Assets/1_ModernSuitsSlotAsset/Scenes_Modern/5_GodOfWar_3X5 1.unity
+    guid: e620a07f80ba3874b8f676e35fb21a13
+  - enabled: 0
+    path: Assets/_Project/Games/CP_Verticle/Scenes/ColorVerticle.unity
+    guid: 62b9e61f29b0ce4409a41808e65ad467
+  - enabled: 0
+    path: Assets/_Project/Games/Poker-new/Poker/Scenes/pokertable.unity
+    guid: b37b67cec82297748be8e6ce8ecc2990
+  - enabled: 0
+    path: Assets/_Project/Games/LudoClassic/Scene/LudoOffline.unity
+    guid: 8c513a2befbed0a468e6b39dd516a1f6
+  - enabled: 0
+    path: Assets/_Project/Games/Poker-new/Poker/PokerGamePlay/Scenes/PokerGamePlay.unity
+    guid: 8554bf52fef27c14cb6c0057c6dca7fb
+  - enabled: 0
+    path: Assets/_Project/Games/Tournament/Scenes/Select_Tournament.unity
+    guid: 3094e384875b0ae4bab5b4028db01241
+  - enabled: 0
+    path: Assets/_Project/Games/Tournament/Scenes/Tournament_Rummy.unity
+    guid: 93d2881b79f18e540ace5c43a559cf7c
+  - enabled: 0
+    path: Assets/_Project/Games/Slot/Scenes/SlotMainScene3X4.unity
+    guid: 694468079cb79514ea5b1fc45960699e
+  - enabled: 0
+    path: Assets/_Project/Games/Slot/Scenes/SlotMainScene3X5.unity
+    guid: 45b7f2d4159aa7145bce45690697ce52
+  m_configObjects:
+    com.unity.addressableassets: {fileID: 11400000, guid: f66e2d991823b434083c4c524425743e, type: 2}
+  m_UseUCBPForAssetBundles: 0
